@@ -8,6 +8,8 @@
 - [Shape Up（Basecamp）](https://basecamp.com/shapeup) —— 免费在线书，6 周周期 + 控制范围的做产品方法，验证后的"定义范围"环节直接可用。
 - [Indie Hackers](https://www.indiehackers.com/) —— 独立开发者社区，大量"我是怎么找到需求并赚到第一笔钱"的一手复盘。
 
+- [品牌 AI 工作室试单练习（Ace Data Cloud）](https://github.com/AceDataCloud/Docs/blob/main/zh-Hans/use-cases/branded-ai-business-guide.mdx) —— 用同一张商品照比较委托交付与客户自助，适合设计小额试用并核对一笔模拟订单。
+
 ## 找需求与差评的地方
 
 - [微信小程序搜一搜](https://mp.weixin.qq.com/) —— 直接在微信里搜同类小程序，看评分和用户吐槽（微信生态内需求的最直接信号）。
